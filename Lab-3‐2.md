@@ -1,1 +1,1 @@
-.
+Within the lab we looked through the packets from both sides that are sent and received when pinging a device. The ping command was the most useful command used within the lab. I did not run into any issues while completing this lab. ARP is the system used within networking to find different devices such as gateways or other computers. You can capture a packet by using wireshark and examine it by double clicking and looking through the different layers of the packet.
