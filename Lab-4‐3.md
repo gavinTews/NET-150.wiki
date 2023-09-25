@@ -1,7 +1,1 @@
-A brief (one sentence) summary describing what you did in the lab.
-
-Any commands or instructions that you found useful and will need to use again in the future.
-
-Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.
-
-Individual labs will also contain specific items to include or questions to answer within your tech journal. You'll find them at the very end of this document.
+Within the lab we learned how to set up a router and corresponding switches. I was unable to get the switch working properly until i clicked the little button in the top right corner of the menu to enable the ports. Simulation mode can be used to show how a system may work without physically putting in the devices or system. I believe the configurations are saved when you update the settings on the config menu. I cannot think of any tips that I need to remember without searching them up
