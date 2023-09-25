@@ -1,7 +1,1 @@
-A brief (one sentence) summary describing what you did in the lab.
-
-Any commands or instructions that you found useful and will need to use again in the future.
-
-Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.
-
-Individual labs will also contain specific items to include or questions to answer within your tech journal. You'll find them at the very end of this document.
+Within the lab we learned how to set up a gateway on a network. I did not have any issues within this lab. You click on the workstation, then on the config menu, and finally click on settings under global and the gateway settings are in there. This can be done by going to the config settings on the switch and then click on the corresponding Ethernet port where the ip and subnet settings should lie. In the bottom right of the screen is the simulation button. You press edit filters on the simulation window that appears.
