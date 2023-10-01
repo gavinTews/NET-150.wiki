@@ -1,0 +1,2 @@
+Within this lab we learned how to set up a router and a sniffer within as network. Router to computer as well as sniffer to switch both require copper cross-over cables. I did not really run into many problems during the lab. First I had to insert the modules into he router. Then, i connected the router to the computer with a copper cross over cable. Next, i connected the router to the switch with a normal copper cable. I then defined the port on the router as the gateway i defined on the other devices. I then enabled all of the ports and they connected.
+
